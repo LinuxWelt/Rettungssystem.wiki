@@ -1,1 +1,1 @@
-Welcome to the Rettungssystem wiki!
+Bitte noch etwas Geduld, während wir die Dokumentation aktualisieren.
